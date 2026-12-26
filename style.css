@@ -1,5 +1,5 @@
 /* html-reset */
-/* by using eric meyer's script http://meyerweb.com/eric/tools/css/reset/ 
+/* by using eric meyer's script http://meyerweb.com/eric/tools/css/reset/
    v2.0 | 20110126
    license: none (public domain)
 */
@@ -664,7 +664,7 @@ header .right-items {
   opacity: 60%;
 }
 #not-key h1{
-  font-weight: 400; 
+  font-weight: 400;
 }
 #not-key:hover {
   opacity: 100%;
